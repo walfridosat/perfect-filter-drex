@@ -8,6 +8,10 @@ Filtro anti-chatter para o [OpenTabletDriver](https://opentabletdriver.net) 0.6.
 3. Abra o OpenTabletDriver, ligue **Perfect Filter Drex Ver 2** em Filters e desligue os outros filtros.
 4. Opcional: em Output, escolha **Drex v2 Absolute Mode**. No osu! stable, ligue o Raw Input.
 
+## Guias
+- [Como usar](docs/COMO-USAR.md): instalação completa, ajustes para a sua área, o que mexer quando algo incomoda e como voltar atrás.
+- [Como testar](docs/COMO-TESTAR.md): gravar um log, conferir o filtro no seu PC, comparar ajustes e checar a proporção da área.
+
 ## Como funciona
 - **Relógio:** a hora em que o report chega pelo USB varia. O filtro reconstrói o relógio da mesa e usa a hora certa de cada amostra (`SampleClock`).
 - **Suavização:** Whittaker–Henderson de ordem 3 com dois regimes. Parado, filtra forte; quando o movimento muda, passa para o leve. A troca é um teste estatístico, não um limite de velocidade (`AdaptiveEstimator`, `KernelBank`).

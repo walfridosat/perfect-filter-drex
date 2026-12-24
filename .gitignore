@@ -4,3 +4,4 @@ obj/
 *.user
 *.csv
 *.csv.gz
+md5cache.json

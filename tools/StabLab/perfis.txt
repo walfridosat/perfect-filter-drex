@@ -1,0 +1,8 @@
+# Formato: nome_na_tabela|chave=valor ...
+# r0 = Hold zone em contagens (a 100 cont/mm: 4.7 = 47 um); rlat = Side zone em contagens (3.0 = 30 um); fade = Zone fade speed em cont/ms (0.68 = 6.8 mm/s)
+1-base sem zona (20/60 thr5)|still=20 motion=60 thr=5
+2-so zona lateral 30 (zero atraso)|still=20 motion=60 thr=4 post=zone r0=0 rlat=3 fade=0.68
+3-rapido (s25 thr3.5 z45/30 f6.5)|still=25 motion=60 thr=3.5 post=zone r0=4.5 rlat=3 fade=0.65
+4-meta PP (s22 thr3.8 z47/30 f6.8)|still=22 motion=60 thr=3.8 post=zone r0=4.7 rlat=3 fade=0.68
+5-firme (s22 thr3.8 z48/30 f7.2)|still=22 motion=60 thr=3.8 post=zone r0=4.8 rlat=3 fade=0.72
+6-meta + 2ms Latency|still=22 motion=60 thr=3.8 L=2 post=zone r0=4.7 rlat=3 fade=0.68
