@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>PerfectFilterDrexVer2</AssemblyName>
+    <RootNamespace>PerfectFilterAdaptive.OTD2</RootNamespace>
+    <Optimize>true</Optimize>
+
+    <!-- OTD supplies its own assemblies at runtime; ship one self-contained plugin DLL. -->
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenTabletDriver.Plugin" Version="0.6.7" PrivateAssets="all" />
+    <!-- Same estimator and logger as v1, unchanged: only the scheduling is new. -->
+    <Compile Include="..\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+    <Compile Include="..\OTD\CsvLog.cs" Link="OTD\CsvLog.cs" />
+  </ItemGroup>
+</Project>
